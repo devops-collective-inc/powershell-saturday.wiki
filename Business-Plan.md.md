@@ -31,7 +31,7 @@ Finding a venue will probably be the toughest part, aside from the marketing, fo
 * Academic facilities. Similar to commercial conference facilities, but usually cheaper or even free. A/V will likely be built-in, and there's rarely a food requirement.
 * Technical training centers. For smaller events, a local training center may have sufficient space, and may offer it for free - and may even throw in pizza for lunch as part of a sponsorship package.
 
-Assemble your numbers before going further in your plan, as the venue will be your major expense.
+Assemble your numbers before going further in your plan, as the venue will be your major expense. Also make sure you know _when_ funds will be due - deposits and so forth will be payable on a schedule, and that should be part of your business plan.
 
 ## Travel Expenses
 Planning to bring in a "headliner" speaker? It's only fair to offer to cover their air and hotel, so guesstimate that. Domestically in the US, covering up to $500 in air, plus a couple of room-nights at a nearby business-class hotel, is considered acceptable. Remember - you only need a few hours of content, so asking for multiple headliners probably isn't necessary. Also, keep in mind that - provided Internet is good enough at your venue - may speakers are willing to present via Skype, avoiding travel expenses. 
@@ -41,5 +41,8 @@ Add up all your anticipated expenses, round up a bit for safety, and divide by t
 
 If you're using [EventBrite](http://eventbrite.com) for registration (recommended, and required if DevOps Collective handles your finances), you can have them pass on their processing fees, which will bump your price slightly. 
 
+## Bootstrap Funds
+You'll probably require a certain amount of money as "bootstrap." Speaker travel, venue deposits, and other funds will be required before you begin or complete ticket sales. Identify these in your business plan. 
+
 ## That's It
-With all of the above information organized and written down, you've got a basic business plan. If you'd like us to review it with you, or help you in other ways, we're happy to do so. [Here's how we can help](how-we-can-help.md).
+With all of the above information organized and written down, you've got a basic business plan. If you'd like us to review it with you, or help you in other ways, we're happy to do so. [Here's how we can help](How-We-Can-Help).
