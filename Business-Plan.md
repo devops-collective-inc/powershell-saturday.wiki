@@ -18,8 +18,8 @@ Next, you need to outline how you plan to reach potential attendees. We recommen
 * Ask local training centers to publicize your event in their facility (you can provide posters or fliers), and to their mailing lists. Offer them a sponsorship recognition in return.
 * Work with local user groups of all kinds to get people to sign up for your mailing list
 * Expand your reach - consider marketing to anywhere within a 3-hour drive.
-* Promote on Twitter (we can help with this)
-* Call major companies in your area and ask to be put into the IT director's voicemail. Explain that you're running a community event on PowerShell, and you'd like to know if any of their folks would be interested in attending.
+* Promote on as many social media channels as you can (Twitter,Facebook,LinkedIn,GooglePlus). (we can help with this)
+* Call major companies in your area and ask to be put into the IT director's voicemail. Explain that you're running a community event on PowerShell, and you'd like to know if any of their folks would be interested in attending. Be prepared to talk about what type of content you are planning.
 
 A free [WordPress](http://wordpress.com) blog can be used as a simple landing page to promote your upcoming event and solicit mailing list signups.
 
