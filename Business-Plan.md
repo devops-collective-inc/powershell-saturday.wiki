@@ -27,7 +27,7 @@ A free [WordPress](http://wordpress.com) blog can be used as a simple landing pa
 Finding a venue will probably be the toughest part, aside from the marketing, for a lot of people. Here are some suggestions, along with pros and cons of each.
 
 * Hotels. Most smaller brands will have a meeting room that can handle a couple dozen people; larger hotels will have full-fledged conference centers accommodating hundreds or thousands. You'll pay a rental fee if you're not guaranteeing hotel room nights, and you'll be expected to spend a good chunk of money on food and beverage. Don't forget that tax and gratuities are usually added to those food charges. Selecting a less-busy time of year may help reduce the additional financial commitments. Get quotes. You'll also pay for A/V (projector, screen, microphone), so ask for that to be included in your quote.
-* Conference centers. Non-hotel commercial conference centers work similarly to hotels, but without the room-nights. They may have a good and beverage minimum, or they may simply offer catering through selected outside vendors. Again, A/V is likely to be an upcharge.
+* Conference centers. Non-hotel commercial conference centers work similarly to hotels, but without the room-nights. They may have a food and beverage minimum, or they may simply offer catering through selected outside vendors. Again, A/V is likely to be an upcharge.
 * Academic facilities. Similar to commercial conference facilities, but usually cheaper or even free. A/V will likely be built-in, and there's rarely a food requirement.
 * Technical training centers. For smaller events, a local training center may have sufficient space, and may offer it for free - and may even throw in pizza for lunch as part of a sponsorship package.
 
