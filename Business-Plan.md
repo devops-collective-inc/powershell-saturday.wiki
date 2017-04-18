@@ -2,7 +2,9 @@
 This is where you think through all the different aspects of your event. There are no hard-and-fast correct/incorrect answers, here, but we'll try to provide some basic guidance.
 
 ## Event Overall
-We assume that you're looking to run a 1-day event (it doesn't _need_ to be on a Saturday, if that doesn't work as well in your area) featuring a single track of content. We assume you'll start at around 9 in the morning, break for lunch for an hour, and run until around 4 in the afternoon. That's about 5 hours worth of content, factoring in a break in the morning and afternoon. If you're planning a slightly different style of event, just account for that as you build your plan.
+We assume that you're looking to run a 1-day event (it doesn't _need_ to be on a Saturday, if that doesn't work as well in your area) featuring a single track of content. We assume you'll start at around 9 in the morning, break for lunch for an hour, and run until around 4 in the afternoon. That's about 5 hours worth of content, factoring in a break in the morning and afternoon. If you're planning a slightly different style of event, just account for that as you build your plan. 
+
+You should include some tentative dates or at least a rough time frame for your event. You should begin planning your event, including the business plan at least 6 months out from your intended date.
 
 Each of the following sections should be a section in your business plan. 
 
@@ -44,5 +46,8 @@ If you're using [EventBrite](http://eventbrite.com) for registration (recommende
 ## Bootstrap Funds
 You'll probably require a certain amount of money as "bootstrap." Speaker travel, venue deposits, and other funds will be required before you begin or complete ticket sales. Identify these in your business plan. 
 
+## Creating your plan
+We don't have any hard and fast rules regarding the layout of your plan other than the items we've mentioned are easily identified. Of course, be sure to include contact and email information. Microsoft Word has a number of business plan templates you can download and use as a starting guide.
+
 ## That's It
-With all of the above information organized and written down, you've got a basic business plan. If you'd like us to review it with you, or help you in other ways, we're happy to do so. [Here's how we can help](How-We-Can-Help).
+With all of the above information organized and written down, you've got a basic business plan. If you'd like us to review it with you, or help you in other ways, we're happy to do so. [Here's how we can help](How-We-Can-Help). Send your finished business plan to [Saturdays@powerShell.org](Saturdays@powershell.org)
